@@ -1,0 +1,81 @@
+# Build results
+bin/
+obj/
+[Dd]ebug/
+[Dd]ebugPublic/
+[Rr]elease/
+[Rr]eleases/
+x64/
+x86/
+[Ww][Ii][Nn]32/
+[Aa][Rr][Mm]/
+[Aa][Rr][Mm]64/
+bld/
+[Bb]in/
+[Oo]bj/
+[Ll]og/
+[Ll]ogs/
+
+# Visual Studio cache/options
+.vs/
+
+# Visual Studio Code
+.vscode/
+*.code-workspace
+
+# Rider
+.idea/
+*.sln.iml
+*.DotSettings.user
+
+# User-specific files
+*.rsuser
+*.suo
+*.user
+*.userosscache
+*.sln.docstates
+*.userprefs
+
+# Local development files
+.claude/
+.serena/
+
+# NuGet Package Manager
+.nuget/
+.nupkg
+*.nupkg
+*.snupkg
+*.lock.json
+
+# Application cache and generated files
+*.csv
+*.txt
+processed_files_cache.txt
+isbn_cache.csv
+ai_cache.csv
+
+# Local development/debugging
+local_debug/
+temp/
+*.log
+
+# IDE specific
+.DS_Store
+Thumbs.db
+
+# Project-specific internal documentation (not for public repo)
+CLAUDE.md
+IMPROVEMENTS.md
+IMPROVEMENTS_QUICK_START.md
+IMPLEMENTATION_SUMMARY.md
+OPEN_LIBRARY_INTEGRATION_SUMMARY.md
+OPEN_LIBRARY_QUICK_START.md
+OPEN_LIBRARY_SUBJECTS.md
+PERFORMANCE_AND_CONFIG.md
+CHANGELOG_PERFORMANCE_CONFIG.md
+CHANGES_SUMMARY.txt
+
+# Environment files
+.env
+.env.local
+.env.*.local
