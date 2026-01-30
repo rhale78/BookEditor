@@ -1,6 +1,6 @@
 # GitHub Repository Preparation
 
-This document outlines what has been done to prepare BookEditor for a public GitHub repository.
+This document outlines what has been done to prepare eBookOrganizer for a public GitHub repository.
 
 ## Security Audit ✓
 
@@ -21,7 +21,7 @@ This document outlines what has been done to prepare BookEditor for a public Git
 ```
 ✓ README.md                 - Comprehensive project documentation
 ✓ .gitignore               - Excludes build artifacts and local files
-✓ BookEditor.csproj        - Project configuration (safe, no secrets)
+✓ eBookOrganizer.csproj    - Project configuration (safe, no secrets)
 ✓ Program.cs               - Application entry point
 ✓ Form1.cs                 - Main application logic (~2700 lines)
 ✓ Form1.Designer.cs        - Auto-generated UI definitions
@@ -40,7 +40,7 @@ This document outlines what has been done to prepare BookEditor for a public Git
 ✗ .serena/                 - Serena assistant internal files
 ✗ *.csv                    - Generated cache files (isbn_cache, ai_cache)
 ✗ *.txt                    - Generated tracking files (processed_files_cache)
-✗ BookEditor.csproj.user   - User-specific project settings
+✗ eBookOrganizer.csproj.user - User-specific project settings
 ```
 
 ### Remove These Files (Internal Documentation)
@@ -92,7 +92,7 @@ DELETE BEFORE PUSHING:
 
 Before pushing to GitHub, complete these steps:
 
-- [ ] Create GitHub repository (yourusername/BookEditor)
+- [ ] Create GitHub repository (yourusername/eBookOrganizer)
 - [ ] Add LICENSE file (recommend MIT or GPL)
 - [ ] Delete all "INTERNAL" md files listed above
 - [ ] Verify .gitignore is in place

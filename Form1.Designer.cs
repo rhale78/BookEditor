@@ -1,4 +1,4 @@
-﻿namespace BookEditor
+﻿namespace eBookOrganizer
 {
     partial class Form1
     {

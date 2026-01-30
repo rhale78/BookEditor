@@ -1,4 +1,4 @@
-namespace BookEditor
+namespace eBookOrganizer
 {
     internal static class Program
     {

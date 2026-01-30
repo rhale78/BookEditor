@@ -16,7 +16,7 @@ using UglyToad.PdfPig.Outline;
 using PdfSharp.Pdf;
 using PdfSharp.Drawing;
 
-namespace BookEditor
+namespace eBookOrganizer
 {
     public partial class Form1 : Form
     {

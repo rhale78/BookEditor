@@ -1,6 +1,6 @@
-# BookEditor
+# eBookOrganizer
 
-A Windows Forms desktop application for intelligent batch processing of PDF books. BookEditor combines local AI analysis with the Open Library API to automatically extract metadata, organize books, and rename files intelligently.
+A Windows Forms desktop application for intelligent batch processing of PDF books. eBookOrganizer combines local AI analysis with the Open Library API to automatically extract metadata, organize books, and rename files intelligently.
 
 ![.NET 9.0](https://img.shields.io/badge/.NET-9.0-512BD4?logo=dotnet) ![Windows](https://img.shields.io/badge/Platform-Windows%20Forms-0078D4) ![License](https://img.shields.io/badge/License-MIT-green)
 
@@ -32,8 +32,8 @@ A Windows Forms desktop application for intelligent batch processing of PDF book
 
 1. Clone the repository:
    ```bash
-   git clone https://github.com/yourusername/BookEditor.git
-   cd BookEditor
+   git clone https://github.com/yourusername/eBookOrganizer.git
+   cd eBookOrganizer
    ```
 
 2. Build the project:
@@ -53,14 +53,14 @@ A Windows Forms desktop application for intelligent batch processing of PDF book
    dotnet publish -c Release -r win-x64 --self-contained
    ```
 
-2. Find the executable in `bin/Release/net9.0-windows/win-x64/publish/BookEditor.exe`
+2. Find the executable in `bin/Release/net9.0-windows/win-x64/publish/eBookOrganizer.exe`
 
 ## Usage
 
 ### Basic Workflow
 
 1. **Launch the Application**
-   - Run BookEditor.exe
+   - Run eBookOrganizer.exe
 
 2. **Select Directory**
    - Click "Select Directory" to choose a folder containing PDF files
@@ -220,14 +220,14 @@ File Renaming/Organization
 ## File Organization
 
 ```
-BookEditor/
+eBookOrganizer/
 ├── bin/                          # Build output (not in repo)
 ├── obj/                          # Build artifacts (not in repo)
 ├── Form1.cs                       # Main application logic (~2700 lines)
 ├── Form1.Designer.cs              # Auto-generated UI definitions
 ├── Form1.resx                     # UI resource file
 ├── Program.cs                     # Entry point
-├── BookEditor.csproj              # Project configuration
+├── eBookOrganizer.csproj          # Project configuration
 └── README.md                      # This file
 ```
 
