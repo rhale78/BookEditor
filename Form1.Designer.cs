@@ -333,7 +333,7 @@
             this.Controls.Add(this.btnSelectDirectory);
             this.Controls.Add(this.statusStrip1);
             this.Name = "Form1";
-            this.Text = "Book Editor";
+            this.Text = "eBook Organizer";
             ((System.ComponentModel.ISupportInitialize)(this.dataGridView1)).EndInit();
             this.statsFlowLayoutPanel.ResumeLayout(false);
             this.statsFlowLayoutPanel.PerformLayout();
